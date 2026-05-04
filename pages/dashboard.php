@@ -26,7 +26,7 @@ $sc=['Done'=>'bg','InProgress'=>'bs','Pending'=>'ba'];
   <div class="tr">
     <button class="thbtn" id="thBtn" onclick="toggleTheme()" title="Toggle dark mode">🌙</button>
     <a href="installations.php?action=new" class="btn btn-p">+ New Installation</a>
-  </div>
+  </div>     
 </div>
 <div class="page">
   <div class="sgrid">
